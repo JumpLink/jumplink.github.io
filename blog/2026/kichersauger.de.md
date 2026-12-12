@@ -22,15 +22,25 @@ laden.
 
 ## So klingt er
 
-Hochgehoben: „Hiiilfe, ich fliege! Lass mich runter, lass mich runter! Ich hab doch Höhenangst!“ ([anhören](kichersauger-41.mp3))
+Hochgehoben: „Hiiilfe, ich fliege! Lass mich runter, lass mich runter! Ich hab doch Höhenangst!“
 
-Hochgehoben, eine andere Variante: „Hey! Ich bin doch kein Flugzeug!“ ([anhören](kichersauger-41-3.mp3))
+![Hochgehoben](kichersauger-41.mp3)
 
-Gesucht über „Locate“: „Kuckuck! Hier bin ich! Du hast mich gefunden!“ ([anhören](kichersauger-45-2.mp3))
+Hochgehoben, eine andere Variante: „Hey! Ich bin doch kein Flugzeug!“
 
-Die Station leert ihn: „Achtung, jetzt wird abgesaugt!“, dann ein Rülpser ([anhören](kichersauger-110-3.mp3)).
+![Hochgehoben, andere Variante](kichersauger-41-3.mp3)
 
-Ausschalten: „Gute Nacht … schlaf schön …“, dann Schnarchen ([anhören](kichersauger-200.mp3)).
+Gesucht über „Locate“: „Kuckuck! Hier bin ich! Du hast mich gefunden!“
+
+![Gesucht](kichersauger-45-2.mp3)
+
+Die Station leert ihn: „Achtung, jetzt wird abgesaugt!“, dann ein Rülpser.
+
+![Die Station leert ihn](kichersauger-110-3.mp3)
+
+Ausschalten: „Gute Nacht … schlaf schön …“, dann Schnarchen.
+
+![Ausschalten](kichersauger-200.mp3)
 
 Alle Texte stehen in
 [`sayings.txt`](https://github.com/JumpLink/dreame-voice-pack-de/blob/main/sayings.txt).

@@ -24,15 +24,25 @@ robot running Valetudo.
 
 The lines are German. Here is what it says, translated.
 
-Picked up: "Heeelp, I'm flying! Put me down, put me down! I'm scared of heights!" ([listen](kichersauger-41.mp3))
+Picked up: "Heeelp, I'm flying! Put me down, put me down! I'm scared of heights!"
 
-Picked up, another variant: "Hey! I'm not an airplane!" ([listen](kichersauger-41-3.mp3))
+![Picked up](kichersauger-41.mp3)
 
-Found with "Locate": "Peekaboo! Here I am! You found me!" ([listen](kichersauger-45-2.mp3))
+Picked up, another variant: "Hey! I'm not an airplane!"
 
-The dock empties it: "Attention, emptying now!", then a burp ([listen](kichersauger-110-3.mp3)).
+![Picked up, another variant](kichersauger-41-3.mp3)
 
-Powering off: "Good night … sleep well …", then snoring ([listen](kichersauger-200.mp3)).
+Found with "Locate": "Peekaboo! Here I am! You found me!"
+
+![Found](kichersauger-45-2.mp3)
+
+The dock empties it: "Attention, emptying now!", then a burp.
+
+![The dock empties it](kichersauger-110-3.mp3)
+
+Powering off: "Good night … sleep well …", then snoring.
+
+![Powering off](kichersauger-200.mp3)
 
 All lines are in
 [`sayings.txt`](https://github.com/JumpLink/dreame-voice-pack-de/blob/main/sayings.txt).
