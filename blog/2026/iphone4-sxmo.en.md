@@ -11,9 +11,9 @@ to get into it: limera1n for SecureROM, openiBoot as the bootloader. What was mi
 kernel and a userland that feel like a phone. Now it runs
 [Sxmo](https://sxmo.org): Sway with Swaybar, on an Alpine rootfs that lives in RAM.
 
-![The front of a black iPhone 4](iphone4-front.webp "The iPhone 4 (N90AP, Apple A4), photo: K2025, Wikimedia Commons (CC0)")
+![Sxmo running on a white iPhone 4](iphone4-front.webp "Sxmo on the iPhone 4 (N90AP, Apple A4)")
 
-![The iPhone 4 screen showing the Sxmo home screen with Swaybar](sxmo-iphone4.webp "Sxmo on the iPhone 4: Sway with the pixman renderer")
+![The iPhone 4 screen showing the Sxmo home screen with Swaybar](sxmo-iphone4.webp "Screenshot: Sxmo on the iPhone 4, Sway with the pixman renderer")
 
 ## What works
 

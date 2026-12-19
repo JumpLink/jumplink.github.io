@@ -11,9 +11,9 @@ wusste die Open-Source-Welt schon lange: limera1n für die SecureROM, openiBoot 
 Gefehlt hat ein Kernel und ein Userland, das sich wie ein Telefon anfühlt. Jetzt läuft darauf
 [Sxmo](https://sxmo.org): Sway mit Swaybar, auf einem Alpine-Rootfs, das komplett im RAM liegt.
 
-![Die Front eines schwarzen iPhone 4](iphone4-front.webp "Das iPhone 4 (N90AP, Apple A4), Foto: K2025, Wikimedia Commons (CC0)")
+![Sxmo auf einem weißen iPhone 4](iphone4-front.webp "Sxmo auf dem iPhone 4 (N90AP, Apple A4)")
 
-![Der Bildschirm des iPhone 4 mit dem Sxmo-Homescreen und der Swaybar](sxmo-iphone4.webp "Sxmo auf dem iPhone 4: Sway mit dem pixman-Renderer")
+![Der Bildschirm des iPhone 4 mit dem Sxmo-Homescreen und der Swaybar](sxmo-iphone4.webp "Screenshot: Sxmo auf dem iPhone 4, Sway mit dem pixman-Renderer")
 
 ## Was funktioniert
 
