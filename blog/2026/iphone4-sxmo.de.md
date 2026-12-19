@@ -65,5 +65,16 @@ Danke an [kpoxo6op/iphone4-linux](https://github.com/kpoxo6op/iphone4-linux),
 [Sxmo](https://sxmo.org) und [postmarketOS](https://postmarketos.org) für die Grundlage von
 Mobile-Linux, und an alle, die diese Geräte von 2010 am Leben gehalten haben.
 
-Ein großer Teil der Portierung wurde von KI-Agenten gemacht, jedes Ergebnis habe ich auf der
-Hardware geprüft. Anders passt so ein Projekt nicht zwischen Kundenarbeit.
+## Mit KI gemacht
+
+Der größte Teil der Portierung stammt von KI-Agenten: die Kernel-Patches, die Treiber, die
+Initramfs, das Boot-Werkzeug und die Skripte. Dafür habe ich mehrere Modelle benutzt. Claude
+(Anthropic) hat das meiste gebaut und debuggt, Modelle anderer Anbieter, angesteuert über den
+Coding-Agenten [OpenCode](https://opencode.ai), haben das Suchen, Lesen und kleinere Aufgaben
+übernommen. Ich habe die Ziele gesetzt, die Handgriffe an der Hardware gemacht (DFU, Kabel,
+Fotos) und jedes Ergebnis am Telefon selbst geprüft. Ein Treiber gilt erst als funktionierend,
+wenn ich ihn auf dem Gerät habe laufen sehen.
+
+Anders passt so ein Projekt nicht zwischen Kundenarbeit. Es heißt aber auch, dass der Code eine
+menschliche Durchsicht braucht, bevor sich jemand darauf verlässt: lest die Patches, bevor ihr
+ihnen vertraut.

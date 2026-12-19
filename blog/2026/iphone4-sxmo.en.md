@@ -61,5 +61,14 @@ Thanks to [kpoxo6op/iphone4-linux](https://github.com/kpoxo6op/iphone4-linux),
 [Sxmo](https://sxmo.org) and [postmarketOS](https://postmarketos.org) for the mobile Linux
 groundwork, and to everyone who kept these 2010 devices alive.
 
-A lot of the porting work was done by AI agents, with me checking every result on the hardware.
-That is the only way a project like this fits between client work.
+## Made with AI
+
+Most of the porting work was done by AI agents: the kernel patches, the drivers, the initramfs,
+the boot tooling and the scripts. I used several models for it. Claude (Anthropic) did most of the
+building and debugging, and models from other providers, run through the coding agent
+[OpenCode](https://opencode.ai), took over searching, reading and smaller tasks. I set the goals,
+did the hardware steps (DFU, cables, photos) and checked every result on the phone itself. A
+driver counts as working only when I have seen it work on the device.
+
+That is the only way a project like this fits between client work. It also means the code needs
+a human review before anyone relies on it, so read the patches before you trust them.
